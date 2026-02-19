@@ -27,13 +27,13 @@ Players compete against the computer, with scores tracked live and results displ
 ## 📂 Project Structure
 
 Frontend-5/
-|--- index.html  # Main HTML file
-|--- style.css   # Styling UI
-|--- app.js      # Game logic
-|--- img/        # Image for rock paper scissor
-     |--- rock.jpeg
-     |--- paper.jpeg
-     |--- scissor.jpeg
+│── index.html      # Main HTML file
+│── style.css       # Styling for UI
+│── app.js          # Game logic
+└── img/            # Images for Rock Paper Scissor
+    ├── rock.jpeg
+    ├── paper.jpeg
+    └── scissor.jpeg
 
 ---
 
